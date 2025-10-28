@@ -5,6 +5,7 @@ TG交流群: https://t.me/ivgeek \
 
 ## 在线体验
 - 地址：[https://mixauth.onrender.com/](https://mixauth.onrender.com/)
+- 地址2：[https://occupational-hare-dwa-b4b31470.koyeb.app/](https://occupational-hare-dwa-b4b31470.koyeb.app/)
 
 
 ## 功能
